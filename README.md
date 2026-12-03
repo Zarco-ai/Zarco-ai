@@ -1,6 +1,6 @@
 # Hi, I'm Christopher 👋
 
-**Self-taught developer in Houston. I build software and AI tools that real teams use, and I check the AI's work instead of trusting it.**
+**Software developer in Houston. I build software and AI tools that real teams use, and I check the AI's work instead of trusting it.**
 
 I ask a lot of questions, own my mistakes, and I'd rather be useful than impressive.
 
