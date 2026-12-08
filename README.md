@@ -47,15 +47,6 @@ I ask a lot of questions, own my mistakes, and I'd rather be useful than impress
 
 **What changed:** Every answer cites the exact section of the statute behind it. A verifier checks each citation against what the system actually looked up, and if a claim can't be backed up, it refuses instead of guessing.
 
-**Under the hood:** OpenAI tool calling · Pinecone · Streamlit · a 42-question evaluation, including 14 questions it should refuse · 95 tests that run offline.
-
-### 🔍 Data pipeline audit: Harris County business data
-**[Harris-CBP-2023-Audit](https://github.com/Zarco-ai/Harris-CBP-2023-Audit)**
-
-**The problem:** An AI-generated data pipeline produced numbers that looked right and weren't.
-
-**What changed:** I traced the cause (nested categories counted twice), replaced 41 test checks that could never fail, and verified the results row by row against the Census Bureau's own API, with zero mismatches.
-
 ---
 
 ## 📚 Currently learning
